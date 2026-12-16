@@ -4,7 +4,6 @@ public class New {
 {
     int[] nums={12,17,7,-2,-13,99};
     Scanner sc = new Scanner(System.in);
-//maximum number
     int max=nums[0];
     for(int i=1;i<nums.length;i++)
     {
@@ -13,7 +12,6 @@ public class New {
             max=nums[i];
         }
     }
-    //minimum number
     int min=nums[0];
     for(int i=1;i<nums.length;i++)
     {
@@ -24,6 +22,9 @@ public class New {
     }
     System.out.println("Maximum number is: " + max);
     System.out.println("Minimum number is: " + min);
-    sc.close();
 }
 }
+
+
+
+
